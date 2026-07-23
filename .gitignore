@@ -1,0 +1,13 @@
+# Dependencies & build output (any depth)
+node_modules/
+dist/
+.netlify/
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# OS / editor
+.DS_Store
